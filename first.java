@@ -14,7 +14,6 @@ public class first {
         List<String> processedLines = new ArrayList<>();
         BufferedReader fileReader = null;
 
-        // 1. Відкриття вхідного файлу з повторним запитом при відсутності
         while (fileReader == null) {
             try {
                 System.out.print("Введіть шлях до вхідного файлу: ");
@@ -31,7 +30,6 @@ public class first {
             }
         }
 
-        // 2. Читання у контейнер, видалення порожніх рядків та заміна послідовностей пробілів
         try {
             String line;
             while ((line = fileReader.readLine()) != null) {
@@ -46,7 +44,6 @@ public class first {
             return;
         }
 
-        // 3. Підрахунок статистики перетвореного тексту
         int lineCount = processedLines.size();
         int totalChars = 0;
         int spaceCount = 0;
@@ -66,7 +63,6 @@ public class first {
         System.out.println("Кількість пробільних символів: " + spaceCount);
         System.out.println("----------------------------------------\n");
 
-        // 4. Запис результату у вихідний файл
         saveToFile(console, processedLines);
     }
 

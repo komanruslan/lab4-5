@@ -12,8 +12,6 @@ public class second {
         while (true) {
             BufferedReader fileReader = null;
             File inFile = null;
-
-            // Повторний запит шляху, якщо файл не знайдено
             while (fileReader == null) {
                 try {
                     System.out.print("\nВведіть шлях до файлу: ");
@@ -30,7 +28,6 @@ public class second {
                 }
             }
 
-            // Посимвольне читання з буфера та підрахунок без пробільних символів
             long charCount = 0;
             try {
                 int ch;
@@ -47,7 +44,6 @@ public class second {
                 System.out.println("Помилка читання файлу: " + e.getMessage());
             }
 
-            // Запит на перевірку наступного файлу ("у кожному текстовому файлі")
             try {
                 System.out.print("Перевірити ще один файл? (y - так, інша клавіша - вихід): ");
                 String again = console.readLine();
